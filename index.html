@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Meena S — Full Stack Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about"      onclick="closeMenu()">About</a>
+  <a href="#skills"     onclick="closeMenu()">Skills</a>
+  <a href="#experience" onclick="closeMenu()">Experience</a>
+  <a href="#projects"   onclick="closeMenu()">Projects</a>
+  <a href="#education"  onclick="closeMenu()">Education</a>
+  <a href="#contact"    onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">M.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">// Open to opportunities · 2025</div>
+      <h1 class="hero-title">
+        Meena S<span class="gradient">Full Stack Dev.</span>
+      </h1>
+      <p class="hero-sub">
+        CS Engineering graduate passionate about building scalable apps — from pixel-perfect UIs to intelligent ML systems.
+        Currently deepening expertise in <strong>Java Full Stack</strong> (Spring Boot + React).
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact"  class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-avatar">M</div>
+        <h3>Meena S</h3>
+        <p>Tiruvallur, Tamil Nadu</p>
+        <div class="hero-card-stats">
+          <div class="stat-box"><span class="num">8.4</span><span class="lbl">CGPA</span></div>
+          <div class="stat-box"><span class="num">2</span><span class="lbl">Internships</span></div>
+          <div class="stat-box"><span class="num">2</span><span class="lbl">Projects</span></div>
+          <div class="stat-box"><span class="num">4+</span><span class="lbl">Certs</span></div>
+        </div>
+        <div class="hero-tags">
+          <span class="htag on">Python</span>
+          <span class="htag on">Django</span>
+          <span class="htag">Spring Boot</span>
+          <span class="htag on">ML/DL</span>
+          <span class="htag">React.js</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ===== ABOUT ===== -->
+<div class="section-wrap" id="about">
+  <div class="sec-eyebrow">01 — About Me</div>
+  <h2 class="sec-title">Engineer by degree,<br>Builder by passion.</h2>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>I'm a <strong>Computer Science graduate (2025)</strong> from Apollo College of Engineering with a strong foundation in both frontend engineering and machine learning. My journey spans from crafting responsive UIs to training deep learning models on real-world datasets.</p>
+      <p>During my internships, I shipped performance-optimised UI components at <strong>Grafixui Info Pvt. Ltd.</strong> and built end-to-end ML pipelines at <strong>Spiro Prime Tech</strong> — giving me a well-rounded view of the full software development lifecycle.</p>
+      <p>Currently levelling up my backend skills with <strong>Spring Boot and React.js</strong> through a 6-month intensive at FITA Academy. I thrive at the intersection of clean code, thoughtful design, and data-driven intelligence.</p>
+    </div>
+    <div class="about-sidebar">
+      <div class="info-block">
+        <h4>Contact</h4>
+        <a href="tel:+919043464976">+91 9043464976</a>
+        <a href="mailto:smeena0207@gmail.com">smeena0207@gmail.com</a>
+        <p>Tiruvallur, Tamil Nadu</p>
+      </div>
+      <div class="info-block">
+        <h4>Profiles</h4>
+        <a href="https://github.com/Meena-027" target="_blank">↗ github.com/Meena-027</a>
+        <a href="https://linkedin.com/in/meena-s" target="_blank">↗ linkedin.com/in/meena-s</a>
+      </div>
+      <div class="info-block">
+        <h4>Languages</h4>
+        <p>Tamil — Native</p>
+        <p>English — Professional</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ===== SKILLS ===== -->
+<div class="section-wrap" id="skills">
+  <div class="sec-eyebrow">02 — Technical Skills</div>
+  <h2 class="sec-title">Tools of the trade.</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-icon">⌨️</div>
+      <h3>Languages</h3>
+      <div class="pills">
+        <span class="pill">Python</span>
+        <span class="pill">Java</span>
+        <span class="pill">JavaScript</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">🌐</div>
+      <h3>Web Development</h3>
+      <div class="pills">
+        <span class="pill">HTML5</span>
+        <span class="pill">CSS3</span>
+        <span class="pill">Django</span>
+        <span class="pill">REST APIs</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">🗄️</div>
+      <h3>Databases</h3>
+      <div class="pills">
+        <span class="pill">MySQL</span>
+        <span class="pill">SQLite</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">🧠</div>
+      <h3>ML / Deep Learning</h3>
+      <div class="pills">
+        <span class="pill">TensorFlow</span>
+        <span class="pill">Keras</span>
+        <span class="pill">NumPy</span>
+        <span class="pill">OpenCV</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">🛠️</div>
+      <h3>Tools &amp; Concepts</h3>
+      <div class="pills">
+        <span class="pill">Git</span>
+        <span class="pill">GitHub</span>
+        <span class="pill">VS Code</span>
+        <span class="pill">OOP</span>
+        <span class="pill">DSA</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-icon">🚀</div>
+      <h3>Currently Learning</h3>
+      <div class="pills">
+        <span class="pill">Spring Boot</span>
+        <span class="pill">React.js</span>
+        <span class="pill">Java Full Stack</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ===== EXPERIENCE ===== -->
+<div class="section-wrap" id="experience">
+  <div class="sec-eyebrow">03 — Experience</div>
+  <h2 class="sec-title">Where I've made an impact.</h2>
+  <div class="timeline">
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-header">
+        <div class="tl-title">Machine Learning Intern</div>
+        <div class="tl-badge">Dec 2024 — Apr 2025</div>
+      </div>
+      <div class="tl-company">Spiro Prime Tech &nbsp;·&nbsp; Remote</div>
+      <ul class="tl-list">
+        <li>Implemented ML models using Python, TensorFlow, Keras, and NumPy on real-world datasets.</li>
+        <li>Performed end-to-end preprocessing: feature engineering, normalization, and data augmentation.</li>
+        <li>Evaluated model performance using accuracy, precision, recall, and image processing metrics.</li>
+      </ul>
+    </div>
+
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-header">
+        <div class="tl-title">UI Developer Intern</div>
+        <div class="tl-badge">Jul 2024 — Aug 2024</div>
+      </div>
+      <div class="tl-company">Grafixui Info Pvt. Ltd. &nbsp;·&nbsp; Tiruvallur, TN</div>
+      <ul class="tl-list">
+        <li>Built interactive UI components using HTML5, CSS3, and JavaScript following modern UX/UI principles.</li>
+        <li>Improved page load performance by <strong style="color:var(--accent)">20%</strong> through query optimisation and code cleanup.</li>
+        <li>Documented technical workflows, contributing to the team knowledge base.</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ===== PROJECTS ===== -->
+<div class="section-wrap" id="projects">
+  <div class="sec-eyebrow">04 — Projects</div>
+  <h2 class="sec-title">Things I've built.</h2>
+  <div class="projects-grid">
+
+    <div class="proj-card">
+      <div class="proj-banner">
+        <div class="proj-banner-bg">DL</div>
+        <div class="proj-banner-icon">🩸</div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-type">Deep Learning · Computer Vision</div>
+        <h3 class="proj-name">Blood Group Classification via Fingerprint</h3>
+        <p class="proj-desc">Built a CNN pipeline to classify blood groups from fingerprint images. Designed and benchmarked two distinct architectures, achieving competitive accuracy through preprocessing and augmentation.</p>
+        <div class="proj-tech">
+          <span class="tech-pill">Python</span>
+          <span class="tech-pill">TensorFlow</span>
+          <span class="tech-pill">Keras</span>
+          <span class="tech-pill">CNN</span>
+          <span class="tech-pill">OpenCV</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-banner">
+        <div class="proj-banner-bg">WEB</div>
+        <div class="proj-banner-icon">💻</div>
+      </div>
+      <div class="proj-body">
+        <div class="proj-type">Frontend · Web Development</div>
+        <h3 class="proj-name">Personal Portfolio Website</h3>
+        <p class="proj-desc">Responsive portfolio showcasing projects and skills with animated sections and a contact form. Designed and developed from scratch with modern UX principles and clean semantic code.</p>
+        <div class="proj-tech">
+          <span class="tech-pill">HTML5</span>
+          <span class="tech-pill">CSS3</span>
+          <span class="tech-pill">JavaScript</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ===== EDUCATION ===== -->
+<div class="section-wrap" id="education">
+  <div class="sec-eyebrow">05 — Education</div>
+  <h2 class="sec-title">Academic journey.</h2>
+  <div class="edu-grid">
+    <div class="edu-card">
+      <div class="edu-year">2021 — 2025</div>
+      <div class="edu-degree">B.E. Computer Science Engineering</div>
+      <div class="edu-school">Apollo College of Engineering</div>
+      <div class="edu-score">★ &nbsp;8.4 / 10 CGPA</div>
+    </div>
+    <div class="edu-card">
+      <div class="edu-year">2019 — 2020</div>
+      <div class="edu-degree">HSC — PCMCs</div>
+      <div class="edu-school">Angel Matriculation Hr. Sec. School</div>
+      <div class="edu-score">★ &nbsp;85%</div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<div class="section-wrap" id="certifications">
+  <div class="sec-eyebrow">06 — Certifications</div>
+  <h2 class="sec-title">Always learning.</h2>
+  <div class="certs-grid">
+    <div class="cert-card">
+      <div class="cert-icon">🐍</div>
+      <div>
+        <div class="cert-title">Python Programming</div>
+        <span class="cert-org">CSC</span>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">☕</div>
+      <div>
+        <div class="cert-title">Java In-Plant Training</div>
+        <span class="cert-org">UNIQUE Technologies</span>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🔐</div>
+      <div>
+        <div class="cert-title">Cybersecurity Fundamentals</div>
+        <span class="cert-org">IBM</span>
+      </div>
+    </div>
+    <div class="cert-card">
+      <div class="cert-icon">🚀</div>
+      <div>
+        <div class="cert-title">Java Full Stack Developer (Ongoing)</div>
+        <span class="cert-org">FITA Academy · 6 Months</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="sec-eyebrow">07 — Contact</div>
+    <h2 class="sec-title">Let's build something together.</h2>
+    <p class="contact-lead">
+      I'm actively looking for opportunities in Full Stack Development, Java Development and Software Development.
+      Whether you have a role, a project, or just want to connect — my inbox is always open.
+    </p>
+    <div class="contact-links">
+      <a href="mailto:smeena0207@gmail.com" class="c-link">✉ &nbsp;smeena0207@gmail.com</a>
+      <a href="https://github.com/Meena-027" target="_blank" class="c-link">⌥ &nbsp;GitHub</a>
+      <a href="https://www.linkedin.com/in/meena-s-361356275" target="_blank" class="c-link">in &nbsp;LinkedIn</a>
+      <a href="tel:+919043464976" class="c-link">☎ &nbsp;+91 90434 64976</a>
+    </div>
+  </div>
+</section>
+
+<footer>Designed &amp; Built by Meena S &nbsp;·&nbsp; © 2025</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
